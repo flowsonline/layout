@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Orion — Console UI Demo</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <div class="prompt" id="prompt">
+      <span id="promptText"></span><span class="cursor">▮</span>
+    </div>
+
+    <section class="monitor">
+      <div class="monitor-frame">
+        <div class="monitor-content" id="monitorContent">
+          <div class="placeholder small">
+            <p class="subtitle">Monitor is compact on simple steps.</p>
+            <div class="chips">
+              <button class="chip">Launch</button>
+              <button class="chip">Promo</button>
+              <button class="chip">Event</button>
+              <button class="chip">Traffic</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="demo-controls">
+        <button data-view="idea" class="btn">Idea (Small)</button>
+        <button data-view="gallery" class="btn">Media Gallery (Medium)</button>
+        <button data-view="preview-vertical" class="btn">Preview Reel/Story (Vertical)</button>
+        <button data-view="preview-square" class="btn">Preview Square (1:1)</button>
+        <button data-view="preview-horizontal" class="btn">Preview Wide (Horizontal)</button>
+      </div>
+    </section>
+
+    <form class="chatbar" id="chatForm">
+      <input type="text" id="chatInput" placeholder="Type your idea or question..." />
+      <button type="submit" class="send">Send</button>
+    </form>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>

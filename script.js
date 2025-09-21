@@ -1,0 +1,1 @@
+const lines=['What’s your post about today?','Upload your logo and media when ready.','Pick formats — I’ll show phone preview.'];let li=0,ci=0;const el=document.getElementById('promptText');function tick(){const line=lines[li];el.textContent=line.slice(0,ci++);if(ci<=line.length){setTimeout(tick,40);}else{setTimeout(()=>{li=(li+1)%lines.length;ci=0;tick();},2000);} }tick();
